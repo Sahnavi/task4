@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="task4.css">
+</head>
+<body>
+  <div class="center-box">
+    <button onclick="location.href='tasklist.html'" class="btn">⬅ Back</button>
+    <h1>👩‍💻 My Portfolio</h1>
+
+    <h2>About Me</h2>
+    <p>I’m a frontend developer passionate about HTML, CSS, and JS.</p>
+
+    <h2>Projects</h2>
+    <ol>
+      <li>To-Do List App</li>
+      <li>Product Listing Page</li>
+    </ol>
+
+    <h2>Contact</h2>
+    <form onsubmit="showMessage(event)">
+      <input type="text" placeholder="Your Name" required><br>
+      <input type="email" placeholder="Your Email" required><br>
+      <textarea placeholder="Your Message" required></textarea><br>
+      <button type="submit" class="btn">Send</button>
+    </form>
+    <p id="successMsg" style="color: green; font-weight: bold;"></p>
+  </div>
+
+  <script>
+    function showMessage(e) {
+      e.preventDefault();
+      document.getElementById("successMsg").innerText = "Message sent successfully!";
+    }
+  </script>
+</body>
+</html>

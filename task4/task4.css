@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: url('https://www.transparenttextures.com/patterns/sketchy.png');
+  background-color: #e3f2fd; /* soft blue */
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.center-box {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  max-width: 600px;
+  width: 90%;
+}
+
+h1, h2 {
+  color: #1565c0; /* dark blue */
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  background: #64b5f6; /* light blue */
+  color: white;
+  font-weight: bold;
+  margin: 8px;
+}
+
+.btn:hover {
+  background: #42a5f5; /* darker on hover */
+}
+
+.main-btn {
+  background: #81d4fa;
+  color: #003c8f;
+}
+
+.main-btn:hover {
+  background: #4fc3f7;
+}
+
+input, textarea, select {
+  padding: 10px;
+  margin: 10px 0;
+  width: 80%;
+  border: 2px solid #bbdefb;
+  border-radius: 10px;
+  outline: none;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background-color: #e3f2fd;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li span {
+  flex-grow: 1;
+  margin-left: 10px;
+}
